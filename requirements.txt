@@ -11,6 +11,8 @@ certifi==2026.2.25
 charset-normalizer==3.4.7
 idna==3.11
 PySocks==1.7.1
+# 请求头声明了 br，缺少此库时响应无法解压（会误报"用户不存在"）
+brotli==1.2.1
 
 # 终端UI
 rich==14.3.3
