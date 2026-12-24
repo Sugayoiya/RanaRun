@@ -12,3 +12,6 @@ presale_config.json
 logs/
 .venv/
 .DS_Store
+
+# 忽略全局配置（含代理密钥、通知 token）
+/config/
